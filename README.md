@@ -1,6 +1,6 @@
 # Hi, I am Kishan Borad
 
-I am moving from QA and test engineering into product ownership and agile delivery, with 7 years in QA and software delivery behind me. I am based in Jersey City, NJ.
+I am moving from QA and test engineering into product ownership and agile delivery, with 7 years in QA and software delivery behind me. I am based in California.
 
 What I bring:
 
